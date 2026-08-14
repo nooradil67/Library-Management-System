@@ -1,0 +1,8 @@
+{
+  "name": "Remix Library Management System",
+  "description": "A comprehensive, responsive Library Management System built for Software Validation \u0026 Verification with local persistent storage, full CRUD operations, book \u0026 member cataloging, circulation tracking, and automated V\u0026V test runner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
